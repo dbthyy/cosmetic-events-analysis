@@ -39,7 +39,7 @@ The dashboard follows an **"Overview to Detail"** analysis principle across 3 pa
 
 Deep dive into major cosmetics brands (Chanel, Dior, Armani Beauty, Clé de Peau Beauté, MAC, YSL Beauty, Estée Lauder, and others) by region and operating model.
 
-- **Revenue by Region:** Europe led globally (~$90M), followed by Latin America (~$85M) and the Middle East (~$75M); North America and Asia-Pacific held steady (~$72–73M). The U.S. was the strongest single market at over $50M.
+- **Revenue by Region:** Europe led globally ($90M), followed by Latin America ($85M) and the Middle East ($75M); North America and Asia-Pacific held steady ($72–73M). The U.S. was the strongest single market at over $50M.
 - **Lease Length vs. Sell-Through:** Mobile Pop-Up Truck and Mall Kiosk performed best with short durations (<47 days) and sell-through above 75%. Standalone Pop-Up was a concern — long duration paired with low sell-through.
 - **Footfall vs. Units Sold (Conversion Quality):** Mall Kiosk converted foot traffic into sales exceptionally well despite average footfall; High-Street drew the most visitors but converted poorly, suggesting it's better suited for brand awareness than direct sales.
 - **Brand Case Studies:** Armani Beauty maximized short Flash Events into a top-2 sell-through rate through scarcity dynamics; Clé de Peau Beauté drew the highest Shop-in-Shop foot traffic but converted it worst, while its Mobile Pop-Up Truck sold out quickly.
